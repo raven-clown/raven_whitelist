@@ -131,6 +131,7 @@ Edit the auto-generated `config.json` file as follows:
 
 ```json
 {
+  "language": "th",
   "discord": {
     "token": "BOT_TOKEN",
     "guildId": "DISCORD_SERVER_ID",

@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "axios": "^1.18.1",
+    "bullmq": "^5.79.1",
+    "discord.js": "^14.26.4",
+    "ioredis": "^5.11.1",
+    "mysql2": "^3.22.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build:bot": "bun build ./src/index.ts --compile --windows-icon ./raven.ico --outfile raven_bot.exe",
+    "build:worker": "bun build ./src/worker.ts --compile --windows-icon ./raven.ico --outfile raven_worker.exe",
+    "build:scaler": "bun build ./src/scaler.ts --compile --windows-icon ./raven.ico --outfile raven_scaler.exe",
+    "build:all": "bun run build:bot && bun run build:worker && bun run build:scaler"
+  }
+}

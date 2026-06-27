@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Sensitive config (มี token, password, secret อยู่ข้างใน)
+config.json
+
+# Compiled executables
+*.exe
+raven_bot.exe
+raven_worker.exe
+raven_scaler.exe
+
+# Logs
+*.log
+logs/
+
+# PM2
+.pm2/
+
+# Environment files (ถ้ามีใช้ .env เพิ่มเข้ามาด้วย)
+.env
+.env.local
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output (ถ้ามี dist/build folder)
+dist/
+build/
